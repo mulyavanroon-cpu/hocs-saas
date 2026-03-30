@@ -41,14 +41,14 @@ export const organizations = pgTable("organizations", {
     .notNull(),
   primaryContactEmail: varchar("primaryContactEmail", { length: 320 }),
   logoUrl: text("logoUrl"),
-  onboardingDismissed: tinyinteger("onboardingDismissed").default(0).notNull(),
+  onboardingDismissed: smallint("onboardingDismissed").default(0).notNull(),
   // ── Enterprise Auth & Access ──────────────────────────────────────────────
-  ssoEnabled: tinyinteger("ssoEnabled").default(0).notNull(),
+  ssoEnabled: smallint("ssoEnabled").default(0).notNull(),
   ssoProvider: varchar("ssoProvider", { length: 64 }),
   ssoEntityId: varchar("ssoEntityId", { length: 512 }),
   ssoSsoUrl: varchar("ssoSsoUrl", { length: 512 }),
   ssoCertificate: text("ssoCertificate"),
-  scimEnabled: tinyinteger("scimEnabled").default(0).notNull(),
+  scimEnabled: smallint("scimEnabled").default(0).notNull(),
   scimToken: varchar("scimToken", { length: 256 }),
   rbacModel: varchar("rbacModel", { length: 32 }).default("standard").notNull(),
   customRoles: json("customRoles"),
@@ -210,7 +210,7 @@ export const actionPlans = pgTable("action_plans", {
   status: text().default("not_started"),
   owner: varchar("owner", { length: 255 }),
   dueDate: timestamp("dueDate"),
-  progressPct: tinyinteger("progressPct").default(0),
+  progressPct: smallint("progressPct").default(0),
   euAiActArticle: varchar("euAiActArticle", { length: 32 }), // e.g. "Article 4"
   createdAt: timestamp("createdAt").defaultNow().notNull(),
   updatedAt: timestamp("updatedAt").defaultNow().notNull(),
@@ -262,7 +262,7 @@ export const reminderLog = pgTable("reminder_log", {
   assessmentId: integer("assessmentId").notNull(),
   respondentId: varchar("respondentId", { length: 128 }).notNull(),
   email: varchar("email", { length: 320 }),
-  reminderDay: tinyinteger("reminderDay"), // 3 or 5
+  reminderDay: smallint("reminderDay"), // 3 or 5
   sentAt: timestamp("sentAt").defaultNow().notNull(),
 });
 
@@ -404,7 +404,7 @@ export const scheduledReports = pgTable("scheduled_reports", {
   includeModules: json("includeModules").$type<string[]>(),
   lastRunAt: timestamp("lastRunAt"),
   nextRunAt: timestamp("nextRunAt"),
-  isActive: tinyinteger("isActive").notNull().default(1),
+  isActive: smallint("isActive").notNull().default(1),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
   updatedAt: timestamp("updatedAt").defaultNow().notNull(),
 });
@@ -418,7 +418,7 @@ export const webhooks = pgTable("webhooks", {
   url: varchar("url", { length: 1024 }).notNull(),
   secret: varchar("secret", { length: 255 }),
   events: json("events").$type<string[]>().notNull(),
-  isActive: tinyinteger("isActive").notNull().default(1),
+  isActive: smallint("isActive").notNull().default(1),
   lastTriggeredAt: timestamp("lastTriggeredAt"),
   failureCount: integer("failureCount").notNull().default(0),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
@@ -434,7 +434,7 @@ export const pulseSchedules = pgTable("pulse_schedules", {
   cadence: text().notNull().default("quarterly"),
   recipientEmails: json("recipientEmails").$type<string[]>().notNull(),
   reminderDaysBefore: integer("reminderDaysBefore").notNull().default(7),
-  enabled: tinyinteger("enabled").notNull().default(1),
+  enabled: smallint("enabled").notNull().default(1),
   nextRunAt: timestamp("nextRunAt"),
   lastRunAt: timestamp("lastRunAt"),
   createdAt: timestamp("createdAt").defaultNow().notNull(),
@@ -613,8 +613,8 @@ export const aiGenerationLog = pgTable("ai_generation_log", {
   modelHint: varchar("model_hint", { length: 100 }).notNull().default("gpai"), // GPAI model type
   promptTokenEstimate: integer("prompt_token_estimate"), // approximate, not exact
   outputTokenEstimate: integer("output_token_estimate"),
-  wasDownloaded: tinyinteger("was_downloaded").notNull().default(0), // 1 if user downloaded the output
-  humanReviewAcknowledged: tinyinteger("human_review_acknowledged").notNull().default(0), // 1 if user confirmed review
+  wasDownloaded: smallint("was_downloaded").notNull().default(0), // 1 if user downloaded the output
+  humanReviewAcknowledged: smallint("human_review_acknowledged").notNull().default(0), // 1 if user confirmed review
   acknowledgedAt: integer("acknowledged_at"), // timestamp of acknowledgement
   createdAt: integer("created_at").notNull().$defaultFn(() => Math.floor(Date.now() / 1000)),
 });
