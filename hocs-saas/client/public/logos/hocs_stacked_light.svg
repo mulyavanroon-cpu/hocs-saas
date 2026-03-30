@@ -1,0 +1,22 @@
+<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="160" fill="#F7F8FA"/>
+  <!-- Ascending bars — centred -->
+  <rect x="42" y="38" width="16" height="32" rx="3" fill="#1A7A6D" opacity="0.35"/>
+  <rect x="64" y="24" width="16" height="46" rx="3" fill="#1A7A6D" opacity="0.60"/>
+  <rect x="86" y="10" width="16" height="60" rx="3" fill="#1A7A6D" opacity="0.85"/>
+  <rect x="108" y="0"  width="16" height="70" rx="3" fill="#E8734A"/>
+  <!-- HOCS wordmark -->
+  <text x="100" y="104"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="28" font-weight="700"
+        letter-spacing="4"
+        fill="#0F2B3C">HOCS</text>
+  <!-- Subtitle -->
+  <text x="100" y="126"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="9" font-weight="400"
+        letter-spacing="0.5"
+        fill="#7A8B99">Human Oversight Capacity Standard</text>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "_note": "PLACEHOLDER — Professional translation required. Items marked [NEEDS TRANSLATION] have not been validated.",
+  "common": {
+    "next": "Avanti",
+    "back": "Indietro",
+    "submit": "Invia",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "loading": "Caricamento…",
+    "error": "Si è verificato un errore",
+    "required": "Obbligatorio"
+  },
+  "assessment": {
+    "title": "Valutazione HOCS",
+    "sectionOf": "Sezione {{current}} di {{total}}",
+    "answeredOf": "{{answered}} di {{total}} risposto",
+    "startTitle": "Valutazione della mentalità di alfabetizzazione all'IA",
+    "startSubtitle": "[NEEDS TRANSLATION] This assessment measures your organisation's collective readiness to work with AI systems responsibly and effectively.",
+    "selectLanguage": "Seleziona lingua",
+    "languageNote": "[NEEDS TRANSLATION] Your responses will be recorded in the selected language.",
+    "sectionA": {
+      "title": "Su di te",
+      "intro": "[NEEDS TRANSLATION] Please tell us a little about yourself and your role."
+    },
+    "sectionB": {
+      "title": "Sicurezza psicologica",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how safe people feel to speak up about AI."
+    },
+    "sectionC": {
+      "title": "Orientamento alla crescita",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to attitudes towards learning around AI."
+    },
+    "sectionD": {
+      "title": "Flessibilità adattiva",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how readily people adapt when AI tools are introduced."
+    },
+    "sectionE": {
+      "title": "Responsabilità consapevole",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to responsibility for AI outcomes."
+    },
+    "sectionF": {
+      "title": "Impegno critico",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how critically people engage with AI outputs."
+    },
+    "sectionG": {
+      "title": "Domande di riflessione",
+      "intro": "[NEEDS TRANSLATION] Please reflect on the following open questions."
+    },
+    "responseScale": {
+      "1": "Fortemente in disaccordo",
+      "2": "In disaccordo",
+      "3": "Né d'accordo né in disaccordo",
+      "4": "D'accordo",
+      "5": "Fortemente d'accordo"
+    },
+    "complete": "Valutazione completata",
+    "completeMessage": "[NEEDS TRANSLATION] Thank you for completing the HOCS assessment."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "assessments": "Valutazioni",
+    "pulse": "Sondaggi Pulse",
+    "reports": "Rapporti",
+    "insights": "Approfondimenti",
+    "settings": "Impostazioni",
+    "auditLog": "Registro di controllo"
+  }
+}

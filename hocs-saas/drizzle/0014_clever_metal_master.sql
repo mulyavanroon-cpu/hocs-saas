@@ -1,0 +1,1 @@
+ALTER TABLE `org_members` ADD `notificationPrefs` text DEFAULT ('{"pulseReminders":true,"regulatoryAlerts":true}');

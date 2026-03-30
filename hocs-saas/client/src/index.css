@@ -1,0 +1,230 @@
+/* TRAC / HOCS Brand — exact colors from official SVG source files */
+/* Primary: #0F2B3C (navy), #1A7A6D (teal), #E8734A (coral) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&family=Raleway:wght@700;800;900&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* TRAC brand tokens available as Tailwind utilities */
+  --color-trac-navy: #0F2B3C;
+  --color-trac-teal: #1A7A6D;
+  --color-trac-coral: #E8734A;
+  --color-trac-text: #F7F8FA;
+  --color-trac-muted: #7A8B99;
+}
+
+:root {
+  /* ── TRAC Brand Colors (exact from SVG source) ── */
+  /* Primary = TRAC teal (#1A7A6D) — used for buttons, links, active states */
+  --primary: oklch(0.47 0.09 175);        /* #1A7A6D teal */
+  --primary-foreground: oklch(0.98 0.005 175);
+
+  /* Coral accent (#E8734A) — CTAs, highlights */
+  --accent: oklch(0.67 0.14 40);          /* #E8734A coral */
+  --accent-foreground: oklch(0.98 0.01 40);
+
+  /* Radius */
+  --radius: 0.5rem;
+
+  /* ── Light mode surfaces ── */
+  --background: oklch(0.96 0.008 200);    /* Very light blue-grey #F4F6F8 */
+  --foreground: oklch(0.18 0.05 210);     /* Near-black navy #0F2B3C */
+  --card: oklch(1 0 0);                   /* Pure white */
+  --card-foreground: oklch(0.18 0.05 210);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.05 210);
+
+  --secondary: oklch(0.93 0.02 200);      /* Light grey-blue */
+  --secondary-foreground: oklch(0.25 0.06 200);
+
+  --muted: oklch(0.93 0.015 200);         /* Subtle grey */
+  --muted-foreground: oklch(0.50 0.04 200); /* #7A8B99 equivalent */
+
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.98 0.01 25);
+
+  --border: oklch(0.87 0.02 200);
+  --input: oklch(0.87 0.02 200);
+  --ring: oklch(0.47 0.09 175);           /* Teal ring */
+
+  /* ── Chart colors (TRAC palette) ── */
+  --chart-1: oklch(0.47 0.09 175);        /* Teal #1A7A6D */
+  --chart-2: oklch(0.67 0.14 40);         /* Coral #E8734A */
+  --chart-3: oklch(0.60 0.10 175);        /* Lighter teal */
+  --chart-4: oklch(0.35 0.07 210);        /* Dark navy */
+  --chart-5: oklch(0.75 0.10 40);         /* Light coral */
+
+  /* ── Sidebar — TRAC dark navy (#0F2B3C) ── */
+  --sidebar: oklch(0.20 0.06 210);        /* #0F2B3C navy */
+  --sidebar-foreground: oklch(0.90 0.02 200); /* #F7F8FA */
+  --sidebar-primary: oklch(0.67 0.14 40); /* Coral #E8734A for active items */
+  --sidebar-primary-foreground: oklch(0.98 0.01 40);
+  --sidebar-accent: oklch(0.26 0.06 210); /* Slightly lighter navy for hover */
+  --sidebar-accent-foreground: oklch(0.90 0.02 200);
+  --sidebar-border: oklch(0.28 0.05 210); /* Subtle border on dark */
+  --sidebar-ring: oklch(0.47 0.09 175);   /* Teal ring */
+}
+
+/* Dark mode — uses TRAC navy as background */
+.dark {
+  --background: oklch(0.20 0.06 210);     /* #0F2B3C navy */
+  --foreground: oklch(0.93 0.01 200);     /* #F7F8FA */
+  --card: oklch(0.24 0.06 210);           /* Slightly lighter navy */
+  --card-foreground: oklch(0.93 0.01 200);
+  --popover: oklch(0.24 0.06 210);
+  --popover-foreground: oklch(0.93 0.01 200);
+  --primary: oklch(0.47 0.09 175);        /* Teal stays consistent */
+  --primary-foreground: oklch(0.98 0.005 175);
+  --secondary: oklch(0.28 0.06 210);
+  --secondary-foreground: oklch(0.80 0.02 200);
+  --muted: oklch(0.28 0.05 210);
+  --muted-foreground: oklch(0.55 0.04 200);
+  --accent: oklch(0.67 0.14 40);          /* Coral */
+  --accent-foreground: oklch(0.98 0.01 40);
+  --destructive: oklch(0.65 0.20 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.47 0.09 175);
+  --chart-1: oklch(0.60 0.10 175);
+  --chart-2: oklch(0.75 0.14 40);
+  --chart-3: oklch(0.47 0.09 175);
+  --chart-4: oklch(0.67 0.14 40);
+  --chart-5: oklch(0.80 0.08 200);
+  --sidebar: oklch(0.18 0.05 210);
+  --sidebar-foreground: oklch(0.90 0.02 200);
+  --sidebar-primary: oklch(0.67 0.14 40);
+  --sidebar-primary-foreground: oklch(0.98 0.01 40);
+  --sidebar-accent: oklch(0.24 0.06 210);
+  --sidebar-accent-foreground: oklch(0.90 0.02 200);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.47 0.09 175);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+  /* HOCS wordmark uses Raleway Bold — matches the geometric sans in the logo */
+  .font-wordmark {
+    font-family: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  /* Display headings */
+  .font-display {
+    font-family: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+  }
+  h1, h2 {
+    font-family: 'Raleway', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  h3, h4 {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1280px;
+    }
+  }
+
+  /* TRAC 4-bar icon mark — used inline in nav */
+  .trac-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .trac-bars span:nth-child(1) { background: #1A7A6D; opacity: 0.35; }
+  .trac-bars span:nth-child(2) { background: #1A7A6D; opacity: 0.55; }
+  .trac-bars span:nth-child(3) { background: #1A7A6D; opacity: 0.80; }
+  .trac-bars span:nth-child(4) { background: #E8734A; opacity: 1; }
+
+  /* TRAC bottom accent bar */
+  .trac-accent-bar {
+    height: 4px;
+    background: #E8734A;
+    width: 100%;
+  }
+}

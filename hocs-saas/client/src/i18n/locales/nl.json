@@ -1,0 +1,68 @@
+{
+  "_note": "PLACEHOLDER — Professional translation required. Items marked [NEEDS TRANSLATION] have not been validated.",
+  "common": {
+    "next": "Volgende",
+    "back": "Terug",
+    "submit": "Verzenden",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "loading": "Laden…",
+    "error": "Er is een fout opgetreden",
+    "required": "Verplicht"
+  },
+  "assessment": {
+    "title": "HOCS-beoordeling",
+    "sectionOf": "Sectie {{current}} van {{total}}",
+    "answeredOf": "{{answered}} van {{total}} beantwoord",
+    "startTitle": "AI-geletterdheid Mindset Beoordeling",
+    "startSubtitle": "[NEEDS TRANSLATION] This assessment measures your organisation's collective readiness to work with AI systems responsibly and effectively.",
+    "selectLanguage": "Taal selecteren",
+    "languageNote": "[NEEDS TRANSLATION] Your responses will be recorded in the selected language.",
+    "sectionA": {
+      "title": "Over u",
+      "intro": "[NEEDS TRANSLATION] Please tell us a little about yourself and your role."
+    },
+    "sectionB": {
+      "title": "Psychologische veiligheid",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how safe people feel to speak up about AI."
+    },
+    "sectionC": {
+      "title": "Groeiorientatie",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to attitudes towards learning around AI."
+    },
+    "sectionD": {
+      "title": "Adaptieve flexibiliteit",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how readily people adapt when AI tools are introduced."
+    },
+    "sectionE": {
+      "title": "Bewust eigenaarschap",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to responsibility for AI outcomes."
+    },
+    "sectionF": {
+      "title": "Kritische betrokkenheid",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how critically people engage with AI outputs."
+    },
+    "sectionG": {
+      "title": "Reflectievragen",
+      "intro": "[NEEDS TRANSLATION] Please reflect on the following open questions."
+    },
+    "responseScale": {
+      "1": "Helemaal mee oneens",
+      "2": "Mee oneens",
+      "3": "Niet eens, niet oneens",
+      "4": "Mee eens",
+      "5": "Helemaal mee eens"
+    },
+    "complete": "Beoordeling voltooid",
+    "completeMessage": "[NEEDS TRANSLATION] Thank you for completing the HOCS assessment."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "assessments": "Beoordelingen",
+    "pulse": "Pulse-enquêtes",
+    "reports": "Rapporten",
+    "insights": "Inzichten",
+    "settings": "Instellingen",
+    "auditLog": "Auditlogboek"
+  }
+}

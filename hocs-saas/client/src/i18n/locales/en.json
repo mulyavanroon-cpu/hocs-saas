@@ -1,0 +1,67 @@
+{
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "error": "An error occurred",
+    "required": "Required"
+  },
+  "assessment": {
+    "title": "HOCS Assessment",
+    "sectionOf": "Section {{current}} of {{total}}",
+    "answeredOf": "{{answered}} of {{total}} answered",
+    "startTitle": "Human Oversight Capacity System",
+    "startSubtitle": "This assessment measures your organisation's collective readiness to work with AI systems responsibly and effectively.",
+    "selectLanguage": "Select language",
+    "languageNote": "Your responses will be recorded in the selected language. The assessment content is the same in all languages.",
+    "sectionA": {
+      "title": "About You",
+      "intro": "Please tell us a little about yourself and your role."
+    },
+    "sectionB": {
+      "title": "Psychological Safety",
+      "intro": "The following statements relate to how safe people feel to speak up, ask questions, and admit uncertainty about AI in your organisation."
+    },
+    "sectionC": {
+      "title": "Growth Orientation",
+      "intro": "The following statements relate to attitudes towards learning, development, and capability building around AI."
+    },
+    "sectionD": {
+      "title": "Adaptive Flexibility",
+      "intro": "The following statements relate to how readily people adapt their ways of working when AI tools are introduced."
+    },
+    "sectionE": {
+      "title": "Conscious Ownership",
+      "intro": "The following statements relate to the sense of personal and collective responsibility for AI outcomes in your organisation."
+    },
+    "sectionF": {
+      "title": "Critical Engagement",
+      "intro": "The following statements relate to how critically and thoughtfully people engage with AI outputs and decisions."
+    },
+    "sectionG": {
+      "title": "Reflective Questions",
+      "intro": "Please take a moment to reflect on the following open questions. Your responses will not be scored but will inform qualitative analysis."
+    },
+    "responseScale": {
+      "1": "Strongly disagree",
+      "2": "Disagree",
+      "3": "Neither agree nor disagree",
+      "4": "Agree",
+      "5": "Strongly agree"
+    },
+    "complete": "Assessment complete",
+    "completeMessage": "Thank you for completing the HOCS assessment. Your responses have been recorded."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "assessments": "Assessments",
+    "pulse": "Pulse Surveys",
+    "reports": "Reports",
+    "insights": "Insights",
+    "settings": "Settings",
+    "auditLog": "Audit Log"
+  }
+}

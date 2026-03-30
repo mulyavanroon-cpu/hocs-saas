@@ -1,0 +1,139 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1772635932842,
+      "tag": "0000_free_millenium_guard",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1772636118146,
+      "tag": "0001_plain_scrambler",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1772658111857,
+      "tag": "0002_free_franklin_storm",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1772699650698,
+      "tag": "0003_swift_gambit",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1772703902364,
+      "tag": "0004_pink_power_pack",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1772719831200,
+      "tag": "0005_flawless_dark_beast",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1772729185409,
+      "tag": "0006_dear_warbound",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1772733425065,
+      "tag": "0007_green_wrecker",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1772783148276,
+      "tag": "0008_sad_marrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1772784698284,
+      "tag": "0009_pale_psylocke",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1772793237360,
+      "tag": "0010_famous_hulk",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1772795925888,
+      "tag": "0011_slimy_sharon_ventura",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "5",
+      "when": 1772817513139,
+      "tag": "0012_narrow_whiplash",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1773075538052,
+      "tag": "0013_slim_blockbuster",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "5",
+      "when": 1773085335137,
+      "tag": "0014_clever_metal_master",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "5",
+      "when": 1773137448366,
+      "tag": "0015_known_masked_marvel",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "5",
+      "when": 1773138663545,
+      "tag": "0016_wealthy_metal_master",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "5",
+      "when": 1773139106692,
+      "tag": "0017_aromatic_nitro",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "5",
+      "when": 1774447163374,
+      "tag": "0018_fantastic_mentor",
+      "breakpoints": true
+    }
+  ]
+}

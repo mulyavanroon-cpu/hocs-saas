@@ -1,0 +1,13 @@
+<svg width="260" height="80" viewBox="0 0 260 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ascending bars (no background — for dark surfaces) -->
+  <rect x="12" y="50" width="14" height="30" rx="3" fill="#1A7A6D" opacity="0.35"/>
+  <rect x="32" y="30" width="14" height="50" rx="3" fill="#1A7A6D" opacity="0.60"/>
+  <rect x="52" y="15" width="14" height="65" rx="3" fill="#1A7A6D" opacity="0.85"/>
+  <rect x="72" y="0"  width="14" height="80" rx="3" fill="#E8734A"/>
+  <!-- HOCS wordmark — white for dark backgrounds -->
+  <text x="104" y="52"
+        font-family="Arial, sans-serif"
+        font-size="38" font-weight="700"
+        letter-spacing="3"
+        fill="#FFFFFF">HOCS</text>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "_note": "PLACEHOLDER — Professional translation required. Items marked [NEEDS TRANSLATION] have not been validated.",
+  "common": {
+    "next": "Weiter",
+    "back": "Zurück",
+    "submit": "Absenden",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "loading": "Wird geladen…",
+    "error": "Ein Fehler ist aufgetreten",
+    "required": "Pflichtfeld"
+  },
+  "assessment": {
+    "title": "HOCS-Bewertung",
+    "sectionOf": "Abschnitt {{current}} von {{total}}",
+    "answeredOf": "{{answered}} von {{total}} beantwortet",
+    "startTitle": "KI-Kompetenz-Mindset-Bewertung",
+    "startSubtitle": "[NEEDS TRANSLATION] This assessment measures your organisation's collective readiness to work with AI systems responsibly and effectively.",
+    "selectLanguage": "Sprache auswählen",
+    "languageNote": "[NEEDS TRANSLATION] Your responses will be recorded in the selected language.",
+    "sectionA": {
+      "title": "Über Sie",
+      "intro": "[NEEDS TRANSLATION] Please tell us a little about yourself and your role."
+    },
+    "sectionB": {
+      "title": "Psychologische Sicherheit",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how safe people feel to speak up about AI in your organisation."
+    },
+    "sectionC": {
+      "title": "Wachstumsorientierung",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to attitudes towards learning and capability building around AI."
+    },
+    "sectionD": {
+      "title": "Adaptive Flexibilität",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how readily people adapt when AI tools are introduced."
+    },
+    "sectionE": {
+      "title": "Bewusstes Eigentum",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to personal and collective responsibility for AI outcomes."
+    },
+    "sectionF": {
+      "title": "Kritisches Engagement",
+      "intro": "[NEEDS TRANSLATION] The following statements relate to how critically people engage with AI outputs."
+    },
+    "sectionG": {
+      "title": "Reflexionsfragen",
+      "intro": "[NEEDS TRANSLATION] Please reflect on the following open questions."
+    },
+    "responseScale": {
+      "1": "Stimme überhaupt nicht zu",
+      "2": "Stimme nicht zu",
+      "3": "Weder noch",
+      "4": "Stimme zu",
+      "5": "Stimme voll zu"
+    },
+    "complete": "Bewertung abgeschlossen",
+    "completeMessage": "[NEEDS TRANSLATION] Thank you for completing the HOCS assessment."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "assessments": "Bewertungen",
+    "pulse": "Pulse-Umfragen",
+    "reports": "Berichte",
+    "insights": "Erkenntnisse",
+    "settings": "Einstellungen",
+    "auditLog": "Prüfprotokoll"
+  }
+}

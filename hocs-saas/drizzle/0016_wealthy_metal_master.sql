@@ -1,0 +1,1 @@
+ALTER TABLE `org_members` ADD `unsubscribe_token_expires_at` bigint;

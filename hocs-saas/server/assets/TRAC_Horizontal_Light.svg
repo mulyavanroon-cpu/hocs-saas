@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 80" width="520" height="80">
+  <rect width="520" height="80" fill="#F7F8FA"/>
+  <rect x="16" y="14" width="38" height="8" rx="1.5" fill="#1A7A6D" opacity="0.3"/>
+  <rect x="16" y="25" width="38" height="8" rx="1.5" fill="#1A7A6D" opacity="0.5"/>
+  <rect x="16" y="36" width="38" height="8" rx="1.5" fill="#1A7A6D" opacity="0.75"/>
+  <rect x="16" y="47" width="38" height="8" rx="1.5" fill="#E8734A"/>
+  <text x="68" y="38" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" fill="#0F2B3C" letter-spacing="-0.3">The Responsible AI Center</text>
+  <text x="68" y="56" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="400" font-style="italic" font-size="10.5" fill="#7A8B99">People govern AI. We make sure they can.</text>
+</svg>
