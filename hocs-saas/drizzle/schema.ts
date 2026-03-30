@@ -68,7 +68,7 @@ export const orgMembers = pgTable("org_members", {
   // JSON: { pulseReminders: boolean, regulatoryAlerts: boolean }
   notificationPrefs: text("notificationPrefs").default('{"pulseReminders":true,"regulatoryAlerts":true}'),
   unsubscribeToken: varchar("unsubscribe_token", { length: 64 }), // one-click unsubscribe token for regulatory digest emails
-  unsubscribeTokenExpiresAt: biginteger("unsubscribe_token_expires_at", { mode: "number" }), // Unix ms expiry for the unsubscribe token
+  unsubscribeTokenExpiresAt: bigint("unsubscribe_token_expires_at", { mode: "number" }), // Unix ms expiry for the unsubscribe token
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 });
 export type OrgMember = typeof orgMembers.$inferSelect;
@@ -703,7 +703,7 @@ export const digestSends = pgTable("digest_sends", {
   lookbackDays: integer("lookback_days").notNull(),
   recipientCount: integer("recipient_count").notNull(),
   updateCount: integer("update_count").notNull(),
-  sentAt: biginteger("sent_at", { mode: "number" }).notNull(), // Unix ms
+  sentAt: bigint("sent_at", { mode: "number" }).notNull(), // Unix ms
 });
 export type DigestSend = typeof digestSends.$inferSelect;
 export type InsertDigestSend = typeof digestSends.$inferInsert;
@@ -715,10 +715,10 @@ export type InsertDigestSend = typeof digestSends.$inferInsert;
 export const regulatorySubscribers = pgTable("regulatory_subscribers", {
   id: integer("id").generatedAlwaysAsIdentity().primaryKey(),
   email: varchar("email", { length: 320 }).notNull().unique(),
-  consentGivenAt: biginteger("consent_given_at", { mode: "number" }).notNull(), // Unix ms — GDPR Art. 7 consent record
+  consentGivenAt: bigint("consent_given_at", { mode: "number" }).notNull(), // Unix ms — GDPR Art. 7 consent record
   consentSource: varchar("consent_source", { length: 128 }).default("regulatory_updates_page").notNull(),
   consentText: text("consent_text").notNull(), // exact text shown to user at time of consent
-  unsubscribedAt: biginteger("unsubscribed_at", { mode: "number" }), // null = active subscriber
+  unsubscribedAt: bigint("unsubscribed_at", { mode: "number" }), // null = active subscriber
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 });
 export type RegulatorySubscriber = typeof regulatorySubscribers.$inferSelect;
