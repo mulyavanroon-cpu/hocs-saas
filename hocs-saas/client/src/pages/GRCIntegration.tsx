@@ -405,7 +405,7 @@ function ApiKeyManager({ orgId }: { orgId: number }) {
             <p className="text-sm text-muted-foreground">Copy this key now — it will not be shown again.</p>
             <div className="flex items-center gap-2">
               <code className="flex-1 text-xs bg-muted border rounded px-3 py-2 font-mono break-all">
-                {showKey ? newKeyValue : `hocs_${"•".repeat(40)}
+                {showKey ? newKeyValue : `hocs_${"•".repeat(40)}`}
               </code>
               <Button size="sm" variant="ghost" className="h-8 px-2 shrink-0" onClick={() => setShowKey((v) => !v)}>
                 {showKey ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
