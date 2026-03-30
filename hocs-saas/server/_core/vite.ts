@@ -48,20 +48,31 @@ export async function setupVite(app: Express, server: Server) {
 }
 
 export function serveStatic(app: Express) {
-  const distPath =
-    process.env.NODE_ENV === "development"
-      ? path.resolve(import.meta.dirname, "../..", "dist", "public")
-      : path.resolve(import.meta.dirname, "public");
-  if (!fs.existsSync(distPath)) {
+  // In production, esbuild bundles server to dist/index.js
+  // so import.meta.dirname = <project>/dist
+  // The vite build outputs to dist/public
+  const distPath = path.resolve(import.meta.dirname, "public");
+
+  const fallback = path.resolve(import.meta.dirname, "..", "dist", "public");
+
+  const resolvedPath = fs.existsSync(distPath)
+    ? distPath
+    : fs.existsSync(fallback)
+      ? fallback
+      : distPath;
+
+  if (!fs.existsSync(resolvedPath)) {
     console.error(
-      `Could not find the build directory: ${distPath}, make sure to build the client first`
+      `Could not find the build directory: ${resolvedPath}, make sure to build the client first`
     );
+  } else {
+    console.log(`[static] Serving from: ${resolvedPath}`);
   }
 
-  app.use(express.static(distPath));
+  app.use(express.static(resolvedPath));
 
-  // fall through to index.html if the file doesn't exist
+  // fall through to index.html for all SPA routes
   app.use("*", (_req, res) => {
-    res.sendFile(path.resolve(distPath, "index.html"));
+    res.sendFile(path.resolve(resolvedPath, "index.html"));
   });
 }
