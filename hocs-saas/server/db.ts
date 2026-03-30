@@ -1,5 +1,7 @@
 import { eq, and, desc, sql, inArray, gte, lte, isNull } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
+import pkg from "pg";
+const { Pool } = pkg;
 import {
   InsertUser,
   users,
@@ -53,7 +55,7 @@ let _db: ReturnType<typeof drizzle> | null = null;
 export async function getDb() {
   if (!_db && process.env.DATABASE_URL) {
     try {
-      _db = drizzle(process.env.DATABASE_URL);
+      _db = drizzle(new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false } }));
     } catch (error) {
       console.warn("[Database] Failed to connect:", error);
       _db = null;
